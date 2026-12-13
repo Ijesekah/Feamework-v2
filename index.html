@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <meta charset="utf-8">
-        <meta viewport="">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
@@ -10,9 +10,9 @@
         <br>
         <p>Have you ever felt the need to buy a new laptop just because you are stuck on a particular storage or RAM.Have 
             you ever thought of or imagined of a laptop that its storage or RAM can be upgraded.What if I tool you 
-            that there is a laptop that has this feature and other unique features. This laptop iscalled the <a href="">Framework Laptop.</a>  
+            that there is a laptop that has this feature and other unique features. This laptop is called the <a href="https://frame.work/">"Framework laptop"</a>">Framework Laptop.</a>  
         </p>
-        <p>Framework laptops are modular and self repairable laptop that are upgradable.This featuresgives it an edge
+        <p>Framework laptops are modular and self repairable laptop that are upgradable.This features gives it an edge
             over other laptop brands.everyone wants a laptop they can rely on for years. It's so easy to upgrade,just 
             open the panel pop out whatever  parts you wnat to remove and fix in a new part.
         </p>
@@ -49,11 +49,45 @@
         <ul>
             <li><b>Upgradable:</b> You can upgrade the storage and the RAM.</li>
             <li><b>Repairable:</b> Every partcan be repalced by youself when they get faulty like battery, keyboard and other parts because they are independent.</li>
-            <li>Customisable: You can choose yourown parts like USB-C, HDMI, USB-A, etc.</li>
+            <li><b>Customisable:</b> You can choose yourown parts like USB-C, HDMI, USB-A, etc.</li>
         </ul>
         <p class="note1"><b>Fill in the form below to find the framework laptop model that best suits you</b></p>
         <p class="note2">Note: The budget option is raelly have effect on the output ofn the form. You can pick the option "not sure" and select uses to bring 
             out the results without the budget influencing it yet.
         </p>
+        <br>
+        <br>
+        <div id="form-card">
+            <p><b>Budget</b></p>
+            <input type="radio" id="not-sure" name="budget" value="not-sure">
+            <label for="not-sure">Not sure</label>
+            <br>
+            <input type="radio" id="low" name="budget" value="low">
+            <label for="low">Low</label>
+            <br>
+            <input type="radio" id="medium" name="budget" value="medium">
+            <label for="medium">Medium</label>
+            <br>
+            <input type="radio" id="high" name="budget" value="high">
+            <label for="high">High</label>
+            <br>
+
+            <p><b>Use/Uses</b></p>
+            <input type="checkbox" is="school" name="use" value="school">
+            <label for="school">School</label>
+            <br>
+            <input type="checkbox" id=video name="use" value="video">
+            <label for="video">Video editing</label>
+            <br>
+            <input type="checkbox" id="coding" name="use" value="coding">
+            <label for="coding">Coding</label>
+            <br>
+            <input type="checkbox" id="gaming" name="use" value="gaming">
+            <label for="gaming">Gaming</label>
+            <br>
+            <br>
+            <button type="button" id="button" onclick="findLaptop">Find My Suitable Lapatop</button>
+        </div>
+        <script src="script.js"></script>
     </body>
 </html>
