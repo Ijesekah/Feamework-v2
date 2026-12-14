@@ -45,9 +45,9 @@ input[type="checkbox"], input[type="radio"] {
     border-radius: 10px;
     padding: 15px;
     display: block;
-    margin-left: 350px;
-    margin-top: 30px;
-    margin-bottom: 20px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 30px auto 20px;
     font-weight: bold;
 }
 #button:hover{
@@ -55,6 +55,26 @@ input[type="checkbox"], input[type="radio"] {
     opacity: 0.6;
 }
 #button:active{
+    color: green;
+    background-color: white;
+}
+#buy-button{
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 30px auto 20px;
+    font-weight: bold;
+}
+#buy-button:hover{
+    cursor: pointer;
+    opacity: 0.6;
+}
+#buy-button:active{
     color: green;
     background-color: white;
 }

@@ -8,37 +8,37 @@
     <body>
         <h2 id="heading">THE MODULAR LAPTOP</h2>
         <br>
-        <p>Have you ever felt the need to buy a new laptop just because you are stuck on a particular storage or RAM.Have 
-            you ever thought of or imagined of a laptop that its storage or RAM can be upgraded.What if I tool you 
-            that there is a laptop that has this feature and other unique features. This laptop is called the <a href="https://frame.work/">"Framework laptop"</a>">Framework Laptop.</a>  
+        <p>Have you ever felt the need to buy a new laptop just because you are stuck on a particular storage or RAM? Have
+            you ever thought of or imagined a laptop whose storage or RAM can be upgraded? What if I told you
+            that there is a laptop with this feature and other unique features? This laptop is called the <a href="https://frame.work/">Framework laptop</a>.
         </p>
-        <p>Framework laptops are modular and self repairable laptop that are upgradable.This features gives it an edge
-            over other laptop brands.everyone wants a laptop they can rely on for years. It's so easy to upgrade,just 
-            open the panel pop out whatever  parts you wnat to remove and fix in a new part.
+        <p>Framework laptops are modular and self-repairable laptops that are upgradeable. This feature gives them an edge
+            over other laptop brands. Everyone wants a laptop they can rely on for years. It's so easy to upgrade: just
+            open the panel, pop out whatever parts you want to remove, and fix in a new part.
         </p>
-        <p>The great minds behind this laptop are <b>Nirav Patel, Poyu Chen and Kieran Levin.</b>There're currently
-            three model of this laptop available in the market today.They are;
+        <p>The great minds behind this laptop are <b>Nirav Patel, Poyu Chen and Kieran Levin.</b> There are currently
+            three models of this laptop available in the market today. They are:
         </p>
         <ol>
             <li><b>Framework Laptop 12:</b></li>
             <ul>
-            <li>Screen: 12.2inch touchscreen, 1920 by 1200</li>
-            <li>360 degree hing fold.It folds all the way to the back</li>
-            <li>GPU: Intel Core i3/i5(13y Gen)</li>
+            <li>Screen: 12.2-inch touchscreen, 1920 by 1200</li>
+            <li>360-degree hinge fold. It folds all the way to the back.</li>
+            <li>CPU: Intel Core i3/i5 (13th Gen)</li>
             <li>RAM: Up to 48GB</li>
             <li>Weight:2.4lbs</li>
             </ul>
             <li><b>Framework Laptop 13:</b></li>
             <ul>
-                <li>Screen:13.5inch, 2256 by 1504</li>
-                <li>CPU:AMD Ryzen 5/7/9 A1 300</li>
+                <li>Screen: 13.5-inch, 2256 by 1504</li>
+                <li>CPU: AMD Ryzen 5/7/9 AI 300</li>
                 <li>RAM: Up to 96GB</li>
                 <li>Weight: 2.87lbs </li>
             </ul>
             <li><b>Framework Laptop 16:</b></li>
             <ul>
-                <li>Screen: 16inch, 2560 by 1600</li>
-                <li>The only laptop that the <b>graphics card</b> is swappable</li>
+                <li>Screen: 16-inch, 2560 by 1600</li>
+                <li>The only laptop whose <b>graphics card</b> is swappable</li>
                 <li>CPU: AMD Ryzen 9 AI 300 + NVIDIA RTX 5070</li>
                 <li>RAM: Up to 96GB</li>
                 <li>Weight: 4.9lbs</li>
@@ -48,12 +48,12 @@
         <br>
         <ul>
             <li><b>Upgradable:</b> You can upgrade the storage and the RAM.</li>
-            <li><b>Repairable:</b> Every partcan be repalced by youself when they get faulty like battery, keyboard and other parts because they are independent.</li>
-            <li><b>Customisable:</b> You can choose yourown parts like USB-C, HDMI, USB-A, etc.</li>
+            <li><b>Repairable:</b> Every part can be replaced by yourself when it gets faulty, like the battery, keyboard and other parts, because they are independent.</li>
+            <li><b>Customisable:</b> You can choose your own parts, like USB-C, HDMI, USB-A, etc.</li>
         </ul>
         <p class="note1"><b>Fill in the form below to find the framework laptop model that best suits you</b></p>
-        <p class="note2">Note: The budget option is raelly have effect on the output ofn the form. You can pick the option "not sure" and select uses to bring 
-            out the results without the budget influencing it yet.
+        <p class="note2">Note: The budget option really has an effect on the output of the form. You can pick the option "not sure" and select uses to bring
+            out the results without the budget influencing them.
         </p>
         <br>
         <br>
@@ -73,10 +73,10 @@
             <br>
 
             <p><b>Use/Uses</b></p>
-            <input type="checkbox" is="school" name="use" value="school">
+            <input type="checkbox" id="school" name="use" value="school">
             <label for="school">School</label>
             <br>
-            <input type="checkbox" id=video name="use" value="video">
+            <input type="checkbox" id="video" name="use" value="video">
             <label for="video">Video editing</label>
             <br>
             <input type="checkbox" id="coding" name="use" value="coding">
@@ -86,8 +86,13 @@
             <label for="gaming">Gaming</label>
             <br>
             <br>
-            <button type="button" id="button" onclick="findLaptop">Find My Suitable Lapatop</button>
+            <button type="button" id="button">Find My Suitable Laptop</button>
+            <div id="results"></div>
         </div>
+        <br>
+        <p>In case you are interested in buying this laptop, click the button below and you will be directed to their official site to buy.</p>
+        <button type="button" id="buy-button">Buy</button>
+        
         <script src="script.js"></script>
     </body>
 </html>
